@@ -1,0 +1,70 @@
+﻿======================================================================
+PRAKTIKUM 14 - SKRIPTIMINE WINDOWSIS
+Kostiantyn Iliushchenko
+======================================================================
+
+[1] Masina nimi: ILIUSHCHENKO-W1
+    PowerShelli versioon: 5.1.26100.9818
+    Windowsi versioon: Microsoft Windows 11 Pro Education (10.0.26200)
+
+[2] Võrgukonfiguratsioon
+    IP-aadress: 10.0.2.15
+    Võrgumask: 255.255.255.0
+    Vaikelüüs: 10.0.2.2
+    DHCP lubatud: True
+    MAC-aadress: 08:00:27:13:F6:5B
+
+[3] Protsessor: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz
+    Põhimälu (RAM): 8 GB
+
+[4] Graafikakaart: VirtualBox Graphics Adapter (WDDM)
+    Draiveri versioon: 7.2.16.24877
+    Draiveri kuupäev: 13.08.2026
+    Ekraani eraldusvõime: 1920 x 892
+
+[5] Kõvakettad
+    Ketas 0: 64 GB, partitsioonitabel GPT
+    Ketas 1: 3906.2 GB, partitsioonitabel GPT
+    Kõvaketaste kogumaht: 3970.2 GB
+    C: ketta vaba ruum: 11.8 GB (kogumaht 62.9 GB)
+
+[6] PCI-siinil olevate seadmete draiverid (8 seadet)
+    CPU to PCI Bridge | tootja: Intel | versioon: 10.0.26100.9974
+    High Definition Audio Controller | tootja: Microsoft | versioon: 10.0.26100.9818
+    Intel(R) PRO/1000 MT Desktop Adapter | tootja: Intel | versioon: 8.4.13.0
+    PCI to ISA Bridge | tootja: Intel | versioon: 10.0.26100.9974
+    Standard SATA AHCI Controller | tootja: Standard SATA AHCI Controller | versioon: 10.0.26100.9974
+    USB xHCI Compliant Host Controller | tootja: Generic USB xHCI Host Controller | versioon: 10.0.26100.9974
+    VirtualBox Graphics Adapter (WDDM) | tootja: Oracle Corporation | versioon: 7.2.16.24877
+    VirtualBox Guest Device | tootja: Oracle Corporation | versioon: 7.2.16.24877
+
+[7] Arvuti kasutajad
+    Administrator | kirjeldus: Built-in account for administering the computer/domain | lokaalne kasutaja: True | keelatud: True
+    DefaultAccount | kirjeldus: A user account managed by the system. | lokaalne kasutaja: True | keelatud: True
+    Guest | kirjeldus: Built-in account for guest access to the computer/domain | lokaalne kasutaja: True | keelatud: True
+    Kostiantyn | kirjeldus:  | lokaalne kasutaja: True | keelatud: False
+    Kostiantyn-tava | kirjeldus:  | lokaalne kasutaja: True | keelatud: False
+    tootaja1 | kirjeldus:  | lokaalne kasutaja: True | keelatud: False
+    tootaja2 | kirjeldus:  | lokaalne kasutaja: True | keelatud: False
+    WDAGUtilityAccount | kirjeldus: A user account managed and used by the system for Windows Defender Application Guard scenarios. | lokaalne kasutaja: True | keelatud: True
+    ylemus | kirjeldus:  | lokaalne kasutaja: True | keelatud: False
+
+[8] Käimasolevate protsesside arv: 159
+
+[9] 10 viimasena käivitatud protsessi (sorteeritud StartTime järgi):
+    dllhost | PID 960 | 23.12.2026 13:36:12
+    powershell | PID 1836 | 23.12.2026 13:36:03
+    conhost | PID 5188 | 23.12.2026 13:36:03
+    VBoxService | PID 6544 | 23.12.2026 13:36:03
+    RuntimeBroker | PID 4876 | 23.12.2026 13:35:27
+    dllhost | PID 1976 | 23.12.2026 13:33:41
+    svchost | PID 6824 | 23.12.2026 13:33:39
+    Notepad | PID 7400 | 23.12.2026 13:32:12
+    OneDrive.Sync.Service | PID 676 | 23.12.2026 13:31:34
+    OneDrive | PID 3424 | 23.12.2026 13:31:27
+
+[10] Kuupäev ja kellaaeg: 23.12.2026 13:36:14
+
+======================================================================
+Valmis. Väljundfail: C:\Users\Kostiantyn\Desktop\kostiantyn_iliushchenko.out.txt
+======================================================================
